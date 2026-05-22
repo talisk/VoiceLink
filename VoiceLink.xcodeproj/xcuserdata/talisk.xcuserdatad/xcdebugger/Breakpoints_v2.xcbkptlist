@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "0DBD5171-FA77-4D1B-8AF3-44B079055462"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A3B8C868-9803-48F6-AFBF-6F7ED2DEBFDF"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "VoiceLink/AudioTrackRow.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "4"
+            endingLineNumber = "4"
+            landmarkName = "AudioTrackRow"
+            landmarkType = "14">
+            <Locations>
+               <Location
+                  uuid = "A3B8C868-9803-48F6-AFBF-6F7ED2DEBFDF - 5fefab28b5471349"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "VoiceLink.AudioTrackRow.audioManager.getter : VoiceLink.AudioManager"
+                  moduleName = "VoiceLink.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/talisk/Documents/WorkspaceVoiceLink/VoiceLink/VoiceLink/AudioTrackRow.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "A3B8C868-9803-48F6-AFBF-6F7ED2DEBFDF - 99170119693f7c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "VoiceLink.AudioTrackRow.$audioManager.getter : SwiftUI.EnvironmentObject&lt;VoiceLink.AudioManager&gt;.Wrapper"
+                  moduleName = "VoiceLink.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/talisk/Documents/WorkspaceVoiceLink/VoiceLink/VoiceLink/AudioTrackRow.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "A3B8C868-9803-48F6-AFBF-6F7ED2DEBFDF - 88840c130406ae01"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "default argument 0 of VoiceLink.AudioTrackRow.init(audioManager: SwiftUI.EnvironmentObject&lt;VoiceLink.AudioManager&gt;, track: VoiceLink.AudioTrack) -&gt; VoiceLink.AudioTrackRow"
+                  moduleName = "VoiceLink.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/talisk/Documents/WorkspaceVoiceLink/VoiceLink/VoiceLink/AudioTrackRow.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
